@@ -8,7 +8,7 @@ EFI Install
 2. В установщике подготовить диск к установке системы через Дисковую утилиту.
 3. Открыть терминал:
 
-   ls /Volumes/ # узнаём название тома с  нсталятором
+   ls /Volumes/  (узнаём название тома с  нсталятором)
 
    "/Volumes/РеальноеИмяТома/Install macOS Sequoia.app/Contents/MacOS/InstallAssistant"
 
