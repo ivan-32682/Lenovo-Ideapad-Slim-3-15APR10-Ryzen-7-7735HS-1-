@@ -14,6 +14,7 @@ EFI Install
      
      ls /Volumes/
 
+
      '''
    * Запускаем инсталятор
 
