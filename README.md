@@ -1,6 +1,7 @@
 # Lenovo-Ideapad-Slim-3-15APR10-Ryzen-7-7735HS
 Hack-EFI
-|Пакет  для установки и загрузки Hackintosh Sequoia на Lenovo IdeaPad Skim 3|
+---
+Пакет  для установки и загрузки Hackintosh Sequoia на Lenovo IdeaPad Skim 3
 Пакет Install.
 Предназначен для установки и первого запуска. 
 В установщике подготовить диск к установке системы через Дисковую утилиту.
