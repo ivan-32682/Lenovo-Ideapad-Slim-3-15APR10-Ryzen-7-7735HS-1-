@@ -10,12 +10,12 @@ EFI Install
 
    * узнаём название тома с  нсталятором
 
-  '''
+          '''
      
      ls /Volumes/
 
 
-    '''
+          '''
    * Запускаем инсталятор
 
      "/Volumes/РеальноеИмяТома/Install macOS Sequoia.app/Contents/MacOS/InstallAssistant"
