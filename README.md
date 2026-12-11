@@ -1,5 +1,5 @@
 # Lenovo-Ideapad-Slim-3-15APR10-Ryzen-7-7735HS
-#Коллекция EFI для установки MacOS Sequoia на Lenovo IdeaPad Slim 3
+# Коллекция EFI для установки MacOS Sequoia на Lenovo IdeaPad Slim 3
 ___
 EFI Install
 ---
