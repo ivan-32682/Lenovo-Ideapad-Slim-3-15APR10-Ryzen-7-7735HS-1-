@@ -14,14 +14,12 @@ EFI Install
 ```
  ls /Volumes/
 
-
 ```    
    
    * Запускаем инсталятор
 
 ```
   "/Volumes/РеальноеИмяТома/Install macOS Sequoia.app/Contents/MacOS/InstallAssistant"
-
 
 ``` 
     
