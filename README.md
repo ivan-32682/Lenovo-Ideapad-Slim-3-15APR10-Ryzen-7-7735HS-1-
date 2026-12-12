@@ -11,7 +11,7 @@
 | **CPU** | AMD Ryzen 7 7735HS (`Rembrandt-R`, 8C/16T) | AMD Vanilla patches + `ForgedInvariant.kext` + `AMDRyzenCPUPowerManagement.kext` | 
 | **iGPU** | AMD Radeon 680M (`1002:1681`, `Rembrandt`) | `RembrandtGfx.kext` + `ATY,bin_image` VBIOS injection | 
 | **Internal Display** | `LEN9156` 1920×1200 @ 60 Hz | `SSDT-PNLF.aml` + `BrightnessKeys.kext` | 
-| **NVMe SSD** | WDC PC SN520) | `NVMeFix.kext` + `SetApfsTrimTimeout = -1` | 
+| **NVMe SSD** | WDC PC SN520 | `NVMeFix.kext` + `SetApfsTrimTimeout = -1` | 
 | **Wi-Fi** | Realtek 8852CE Wi-Fi 6E PCIe (`10EC:C852`) | `AirPort_RTW89.kext` + `IOSkywalkFamily` + `IO80211FamilyLegacy` + `AMFIPass` | 
 | **Bluetooth** | Realtek Bluetooth Adapter (`0BDA:5852`, USB) | `RealtekBluetoothFirmware.kext` + `BlueToolFixup.kext` | 
 | **Ethernet** | Realtek PCIe GbE (`10EC:8168`) | `RealtekRTL8111.kext` | 
