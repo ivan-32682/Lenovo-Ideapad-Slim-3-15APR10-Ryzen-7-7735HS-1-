@@ -19,7 +19,7 @@
 | **Touchpad** | ELAN I2C HID (`ELAN06FA` / `04F3:327E`, 119×73 mm, `AMDI0010`) | `VoodooI2C` + `VoodooI2CHID` + custom [VoodooInput.kext](https://www.google.com/search?q=https://github.com/PiyushAdy/MacVodooWithBetterDragSupport) | 
 | **Keyboard** | Standard PS/2 Keyboard (`IDEA0100`) | `VoodooPS2Controller.kext` + `VoodooPS2Keyboard.kext` | 
 | **Embedded Controller** | ACPI EC (`PNP0C09`) | `ECEnabler.kext` + `SMCBatteryManager.kext` | 
-| **USB / USB4** | AMD USB 3.10 xHCI (`1022:161E`, `1022:15D6`, `1022:15D7`) + USB4 (`1022:162F`) | `USBToolBox.kext` + `UTBMap.kext` | 
+| **USB** | AMD USB 3.10 xHCI (`1022:161E`, `1022:15D6`, `1022:15D7`)| `USBToolBox.kext` + `UTBMap.kext` | 
 
 EFI Install
 ---
