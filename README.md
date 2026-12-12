@@ -38,7 +38,7 @@ EFI Install
    * Запускаем инсталятор
 
 ```
-  "/Volumes/РеальноеИмяТома/Install macOS Sequoia.app/Contents/MacOS/InstallAssistant"
+  "/Volumes/**РеальноеИмяТома**/Install macOS Sequoia.app/Contents/MacOS/InstallAssistant"
 
 ```
 4. Дожидаемся конца установки и перезагрузки.
