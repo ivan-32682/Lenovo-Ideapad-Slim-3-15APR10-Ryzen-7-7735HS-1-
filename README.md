@@ -6,20 +6,20 @@
 
 | Component | Exact Model / Hardware ID | Status | 
 | ----- | ----- | ----- | 
-| **Laptop / Board** | Lenovo IdeaPad Slim (`LENOVO 15ARP10) | OpenCore (`MacBookPro16,3` Work / `iMacPro1,1` Install) | 
+| **Laptop / Board** | Lenovo IdeaPad Slim (LENOVO 15ARP10) | OpenCore (`MacBookPro16,3` Work / `iMacPro1,1` Install) | 
 | **macOS Version** | **macOS Sequoia 15.8** | — | 
 | **CPU** | AMD Ryzen 7 7735HS (`Rembrandt-R`, 8C/16T) | **Working** | 
 | **iGPU** | AMD Radeon 680M (`1002:1681`, `Rembrandt`) | **Working** | 
-| **Internal Display** | `LEN9156` 1920×1200 @ 60 Hz | **Working** | 
+| **Internal Display** | 1920×1200 @ 60 Hz | **Working** | 
 | **NVMe SSD** | WDC PC SN520 | **Working** | 
-| **Wi-Fi** | Realtek 8852CE Wi-Fi 6E PCIe (`10EC:C852`) | **Working** | 
-| **Bluetooth** | Realtek Bluetooth Adapter (`0BDA:5852`, USB) | **Working** | 
-| **Ethernet** | Realtek PCIe GbE (`10EC:8168`) | **Working** | 
-| **Audio Codec** | Realtek ALC257 (`10EC:0257`, controller `1022:15E3`) | **Working** | 
-| **Touchpad** | ELAN I2C HID (`ELAN06FA` / `04F3:327E`, 119×73 mm, `AMDI0010`) | **Working** | 
-| **Keyboard** | Standard PS/2 Keyboard (`IDEA0100`) | **Working** | 
-| **Embedded Controller** | ACPI EC (`PNP0C09`) | **Working | 
-| **USB** | AMD USB 3.10 xHCI (`1022:161E`, `1022:15D6`, `1022:15D7`)| **Working** | 
+| **Wi-Fi** | Realtek 8852CE Wi-Fi 6E PCIe | **Working** | 
+| **Bluetooth** | Realtek Bluetooth Adapter | **Working** | 
+| **Ethernet** | Realtek PCIe GbE | **Working** | 
+| **Audio Codec** | Realtek ALC257 | **Working** | 
+| **Touchpad** | ELAN I2C HID | **Working** | 
+| **Keyboard** | Standard PS/2 Keyboard | **Working** | 
+| **Embedded Controller** | ACPI EC | **Working | 
+| **USB** | AMD USB 3.10 xHCI| **Working** | 
 
 EFI Install
 ---
