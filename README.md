@@ -14,7 +14,6 @@
 | **NVMe SSD** | WDC PC SN520 | **Working** | 
 | **Wi-Fi** | Realtek 8852CE Wi-Fi 6E PCIe | **Working** | 
 | **Bluetooth** | Realtek Bluetooth Adapter | **Working** | 
-| **Ethernet** | Realtek PCIe GbE | **Working** | 
 | **Audio Codec** | Realtek ALC257 | **Working** | 
 | **Touchpad** | ELAN I2C HID | **Working** | 
 | **Keyboard** | Standard PS/2 Keyboard | **Working** | 
