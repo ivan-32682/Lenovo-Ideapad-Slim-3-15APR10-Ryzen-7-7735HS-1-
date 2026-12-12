@@ -18,7 +18,7 @@
 | **Audio Codec** | Realtek ALC257 | **Working** | 
 | **Touchpad** | ELAN I2C HID | **Working** | 
 | **Keyboard** | Standard PS/2 Keyboard | **Working** | 
-| **Embedded Controller** | ACPI EC | **Working | 
+| **Embedded Controller** | ACPI EC | **Working** | 
 | **USB** | AMD USB 3.10 xHCI| **Working** | 
 
 EFI Install
