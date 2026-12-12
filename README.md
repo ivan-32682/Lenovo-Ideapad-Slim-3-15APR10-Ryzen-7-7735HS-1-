@@ -1,8 +1,6 @@
 # Lenovo-Ideapad-Slim-3-15APR10-Ryzen-7-7735HS
 Коллекция EFI для установки MacOS Sequoia на Lenovo IdeaPad Slim 3
 
-Не забываем указать свои данные SMBios для MacBookPro16,3
----
 EFI Install
 ---
 1. Предназначен для установки и первого запуска. 
@@ -26,6 +24,8 @@ EFI Install
 ```
 4. Дожидаемся конца установки и перезагрузки.
 
+Не забываем указать свои данные SMBios для MacBookPro16,3
+---
 Work EFI
 ---
 
