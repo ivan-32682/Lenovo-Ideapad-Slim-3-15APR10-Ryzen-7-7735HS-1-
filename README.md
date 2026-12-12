@@ -31,4 +31,6 @@ Work EFI
 
 После установки для запуска аппаратного ускорения необходимо собрать скрипт для установки фреймбуффера согласно инструкции проекта Radeonized
 
+https://github.com/FranciumOS-org/Radeonized
+
 Проект является форком https://github.com/PiyushAdy/Thinkbook_G7_7735HS_680M_Hackintosh
